@@ -1,7 +1,7 @@
 {
   "format": "badminton-split-v2",
-  "exported": "2026-11-05",
-  "updatedAt": 1793888974004,
+  "exported": "2026-11-19",
+  "updatedAt": 1795113350334,
   "roster": [
     {
       "id": "n41v9fp",
@@ -4432,54 +4432,208 @@
           "from": "swss1kw",
           "to": "2xvmsrc",
           "amt": 3220,
-          "paid": false
+          "paid": true
         },
         {
           "from": "9r5zlnr",
           "to": "2xvmsrc",
           "amt": 3220,
-          "paid": false
+          "paid": true
         },
         {
           "from": "q2bt45c",
           "to": "2xvmsrc",
           "amt": 3220,
-          "paid": false
+          "paid": true
         },
         {
           "from": "bj1x5xc",
           "to": "2xvmsrc",
           "amt": 3220,
-          "paid": false
+          "paid": true
         },
         {
           "from": "n41v9fp",
           "to": "2xvmsrc",
           "amt": 1720,
-          "paid": false
+          "paid": true
         },
         {
           "from": "mzs00j5",
           "to": "2xvmsrc",
           "amt": 690,
-          "paid": false
+          "paid": true
         }
       ],
-      "settled": false
+      "settled": true
+    },
+    {
+      "id": "j47zwos",
+      "date": "2026-11-19",
+      "total": 12978,
+      "heads": 3,
+      "step": 10,
+      "names": {
+        "n41v9fp": "Mi",
+        "2xvmsrc": "Haonan",
+        "q2bt45c": "Jianhong"
+      },
+      "expenses": [
+        {
+          "id": "50gk4sk",
+          "label": "Court hire",
+          "kind": "total",
+          "split": "time",
+          "payer": "n41v9fp",
+          "shares": [
+            "n41v9fp",
+            "2xvmsrc",
+            "q2bt45c"
+          ],
+          "amount": 1500,
+          "qty": 0,
+          "unit": 0,
+          "hours": {
+            "n41v9fp": 1,
+            "2xvmsrc": 2,
+            "q2bt45c": 1
+          }
+        },
+        {
+          "id": "k7y586b",
+          "label": "Shuttles",
+          "kind": "unit",
+          "split": "time",
+          "payer": "2xvmsrc",
+          "shares": [
+            "n41v9fp",
+            "2xvmsrc",
+            "q2bt45c"
+          ],
+          "amount": 0,
+          "qty": 6,
+          "unit": 213,
+          "hours": {
+            "n41v9fp": 1,
+            "2xvmsrc": 2,
+            "q2bt45c": 1
+          }
+        },
+        {
+          "id": "usx3su9",
+          "label": "Shuttles",
+          "kind": "total",
+          "split": "even",
+          "payer": "2xvmsrc",
+          "shares": [
+            "n41v9fp",
+            "q2bt45c"
+          ],
+          "amount": 10200,
+          "qty": 0,
+          "unit": 0,
+          "hours": {}
+        }
+      ],
+      "rows": [
+        {
+          "id": "2xvmsrc",
+          "paid": 11478,
+          "owed": 1389,
+          "r": 10090,
+          "hrs": 2
+        },
+        {
+          "id": "n41v9fp",
+          "paid": 1500,
+          "owed": 5795,
+          "r": -4300,
+          "hrs": 1
+        },
+        {
+          "id": "q2bt45c",
+          "paid": 0,
+          "owed": 5794,
+          "r": -5790,
+          "hrs": 1
+        }
+      ],
+      "tx": [
+        {
+          "from": "q2bt45c",
+          "to": "2xvmsrc",
+          "amt": 5790,
+          "paid": true
+        },
+        {
+          "from": "n41v9fp",
+          "to": "2xvmsrc",
+          "amt": 4300,
+          "paid": true
+        }
+      ],
+      "settled": true
     }
   ],
   "present": [
     "n41v9fp",
-    "swss1kw",
     "9r5zlnr",
     "2xvmsrc",
-    "q2bt45c",
-    "bj1x5xc",
-    "mzs00j5"
+    "q2bt45c"
   ],
-  "expenses": [],
-  "date": "2026-11-05",
-  "unitPrice": 227,
+  "expenses": [
+    {
+      "id": "ulwksaa",
+      "label": "Court hire",
+      "kind": "total",
+      "split": "even",
+      "payer": "n41v9fp",
+      "shares": [
+        "n41v9fp",
+        "9r5zlnr",
+        "2xvmsrc",
+        "q2bt45c"
+      ],
+      "amount": 1500,
+      "qty": 0,
+      "unit": 0,
+      "hours": {}
+    },
+    {
+      "id": "n6hg1d0",
+      "label": "Shuttles",
+      "kind": "unit",
+      "split": "even",
+      "payer": "2xvmsrc",
+      "shares": [
+        "n41v9fp",
+        "9r5zlnr",
+        "2xvmsrc",
+        "q2bt45c"
+      ],
+      "amount": 0,
+      "qty": 6,
+      "unit": 213,
+      "hours": {}
+    },
+    {
+      "id": "zq3p738",
+      "label": "Shuttles",
+      "kind": "total",
+      "split": "even",
+      "payer": "2xvmsrc",
+      "shares": [
+        "n41v9fp",
+        "q2bt45c"
+      ],
+      "amount": 10200,
+      "qty": 0,
+      "unit": 0,
+      "hours": {}
+    }
+  ],
+  "date": "2026-11-19",
+  "unitPrice": 213,
   "step": 10,
-  "defaultHours": 1
+  "defaultHours": 2
 }
