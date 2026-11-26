@@ -1,7 +1,7 @@
 {
   "format": "badminton-split-v2",
-  "exported": "2026-11-19",
-  "updatedAt": 1795113374229,
+  "exported": "2026-11-26",
+  "updatedAt": 1795716986284,
   "roster": [
     {
       "id": "n41v9fp",
@@ -70,6 +70,10 @@
     {
       "id": "mzs00j5",
       "name": "Linda"
+    },
+    {
+      "id": "p0fbenn",
+      "name": "Zeyi"
     }
   ],
   "sessions": [
@@ -4573,11 +4577,162 @@
         }
       ],
       "settled": true
+    },
+    {
+      "id": "mf0sfzq",
+      "date": "2026-11-26",
+      "total": 3047,
+      "heads": 6,
+      "step": 10,
+      "names": {
+        "n41v9fp": "Mi",
+        "9r5zlnr": "Zhe",
+        "2xvmsrc": "Haonan",
+        "q2bt45c": "Jianhong",
+        "mzzgup6": "Qingkun",
+        "p0fbenn": "Zeyi"
+      },
+      "expenses": [
+        {
+          "id": "yey2lib",
+          "label": "Court hire",
+          "kind": "total",
+          "split": "even",
+          "payer": "n41v9fp",
+          "shares": [
+            "n41v9fp",
+            "9r5zlnr",
+            "2xvmsrc",
+            "q2bt45c",
+            "mzzgup6",
+            "p0fbenn"
+          ],
+          "amount": 1500,
+          "qty": 0,
+          "unit": 0,
+          "hours": {}
+        },
+        {
+          "id": "19a5imu",
+          "label": "Shuttles",
+          "kind": "unit",
+          "split": "even",
+          "payer": "2xvmsrc",
+          "shares": [
+            "n41v9fp",
+            "9r5zlnr",
+            "2xvmsrc",
+            "q2bt45c",
+            "mzzgup6",
+            "p0fbenn"
+          ],
+          "amount": 0,
+          "qty": 4,
+          "unit": 227,
+          "hours": {}
+        },
+        {
+          "id": "eyhbmku",
+          "label": "Shuttles",
+          "kind": "unit",
+          "split": "even",
+          "payer": "2xvmsrc",
+          "shares": [
+            "n41v9fp",
+            "9r5zlnr",
+            "2xvmsrc",
+            "q2bt45c",
+            "mzzgup6",
+            "p0fbenn"
+          ],
+          "amount": 0,
+          "qty": 3,
+          "unit": 213,
+          "hours": {}
+        }
+      ],
+      "rows": [
+        {
+          "id": "2xvmsrc",
+          "paid": 1547,
+          "owed": 508,
+          "r": 1050,
+          "hrs": 0
+        },
+        {
+          "id": "n41v9fp",
+          "paid": 1500,
+          "owed": 509,
+          "r": 990,
+          "hrs": 0
+        },
+        {
+          "id": "9r5zlnr",
+          "paid": 0,
+          "owed": 509,
+          "r": -510,
+          "hrs": 0
+        },
+        {
+          "id": "q2bt45c",
+          "paid": 0,
+          "owed": 507,
+          "r": -510,
+          "hrs": 0
+        },
+        {
+          "id": "mzzgup6",
+          "paid": 0,
+          "owed": 507,
+          "r": -510,
+          "hrs": 0
+        },
+        {
+          "id": "p0fbenn",
+          "paid": 0,
+          "owed": 507,
+          "r": -510,
+          "hrs": 0
+        }
+      ],
+      "tx": [
+        {
+          "from": "9r5zlnr",
+          "to": "2xvmsrc",
+          "amt": 510,
+          "paid": false
+        },
+        {
+          "from": "q2bt45c",
+          "to": "2xvmsrc",
+          "amt": 510,
+          "paid": false
+        },
+        {
+          "from": "mzzgup6",
+          "to": "2xvmsrc",
+          "amt": 30,
+          "paid": false
+        },
+        {
+          "from": "mzzgup6",
+          "to": "n41v9fp",
+          "amt": 480,
+          "paid": false
+        },
+        {
+          "from": "p0fbenn",
+          "to": "n41v9fp",
+          "amt": 510,
+          "paid": false
+        }
+      ],
+      "settled": false
     }
   ],
   "present": [],
   "expenses": [],
-  "date": "2026-11-19",
+  "date": "2026-11-26",
   "unitPrice": 213,
   "step": 10,
   "defaultHours": 2
