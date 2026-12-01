@@ -1,7 +1,7 @@
 {
   "format": "badminton-split-v2",
-  "exported": "2026-11-26",
-  "updatedAt": 1795716986284,
+  "exported": "2026-12-01",
+  "updatedAt": 1796143296914,
   "roster": [
     {
       "id": "n41v9fp",
@@ -74,6 +74,10 @@
     {
       "id": "p0fbenn",
       "name": "Zeyi"
+    },
+    {
+      "id": "795lhy5",
+      "name": "Winson"
     }
   ],
   "sessions": [
@@ -4730,10 +4734,65 @@
       "settled": false
     }
   ],
-  "present": [],
-  "expenses": [],
-  "date": "2026-11-26",
+  "present": [
+    "n41v9fp",
+    "2xvmsrc",
+    "mzzgup6",
+    "mzs00j5",
+    "795lhy5"
+  ],
+  "expenses": [
+    {
+      "id": "umw6urj",
+      "label": "Court hire",
+      "kind": "total",
+      "split": "time",
+      "payer": "mzs00j5",
+      "shares": [
+        "n41v9fp",
+        "2xvmsrc",
+        "mzzgup6",
+        "mzs00j5",
+        "795lhy5"
+      ],
+      "amount": 500,
+      "qty": 0,
+      "unit": 0,
+      "hours": {
+        "n41v9fp": 3,
+        "2xvmsrc": 3,
+        "mzzgup6": 2,
+        "mzs00j5": 3,
+        "795lhy5": 2
+      }
+    },
+    {
+      "id": "3wyuy4p",
+      "label": "Shuttles",
+      "kind": "unit",
+      "split": "time",
+      "payer": "2xvmsrc",
+      "shares": [
+        "n41v9fp",
+        "2xvmsrc",
+        "mzzgup6",
+        "mzs00j5",
+        "795lhy5"
+      ],
+      "amount": 0,
+      "qty": 10,
+      "unit": 213,
+      "hours": {
+        "n41v9fp": 3,
+        "2xvmsrc": 3,
+        "mzzgup6": 2,
+        "mzs00j5": 3,
+        "795lhy5": 2
+      }
+    }
+  ],
+  "date": "2026-12-01",
   "unitPrice": 213,
   "step": 10,
-  "defaultHours": 2
+  "defaultHours": 3
 }
